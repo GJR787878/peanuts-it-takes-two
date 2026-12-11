@@ -50,9 +50,8 @@ jobs:
           echo "$RUNNER_TEMP/dotnet" >> "$GITHUB_PATH"
 
       - name: Packer stage
-        env:
-          ANDROID_NDK_HOME: ${{ env.ANDROID_HOME }}/ndk/28.2.13676358
         run: |
+          export ANDROID_NDK_HOME="$ANDROID_HOME/ndk/28.2.13676358"
           cd "$RUNNER_TEMP/peanuts"
           zsh android/ondevice/build.sh "$RUNNER_TEMP/pk" all
           sh dm/peanuts/pack_worker/build.sh "$RUNNER_TEMP/pk/stage" \
