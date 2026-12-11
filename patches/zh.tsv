@@ -1,0 +1,466 @@
+Settings	设置
+Build	构建
+Go on anyway	仍然继续
+Name	名称
+Open Builds	打开构建
+Open the game page	打开游戏页面
+Retry	重试
+Size 	大小 
+Allow file access	允许访问文件
+Continue	继续
+Import 	导入 
+New Mii	新建 Mii
+Peanuts Native	Peanuts Native
+Play	开始游戏
+Ready	就绪
+Reset	重置
+Resume	继续
+Share log	分享日志
+Stop	停止
+Stop the game?	停止游戏？
+What's new	更新内容
+A game's name	游戏名称
+Add a DLC folder	添加 DLC 文件夹
+Add game: your dump is…	添加游戏：你的 dump 是…
+Build all	全部构建
+Build all…	全部构建…
+Cancel	取消
+Checking…	检查中…
+Details copied	详情已复制
+Dismiss	关闭
+Frame rate cap \u00b7 	帧率上限 · 
+Free up space	释放空间
+Games with their own layout	使用独立布局的游戏
+Import again	重新导入
+Import again with DLC	连同 DLC 重新导入
+In games, A is	游戏中，A 键是
+Installing 	正在安装 
+Kit file not used	未使用 kit 文件
+Later	稍后
+Library	游戏库
+No log of this game yet.	这个游戏还没有日志。
+Player 	玩家 
+Player 1	玩家 1
+Remove	移除
+Remove 	移除 
+Search all amiibo	搜索全部 amiibo
+Set up 	设置 
+Stop all	全部停止
+Switch 2 Edition	Switch 2 版
+Switch profile	Switch 用户
+The save: 	存档：
+This release has no notes.	这个版本没有说明。
+Try again	重试
+Try anyway	仍然尝试
+Unsaved progress is lost. The log stays for Share log.	未保存的进度会丢失，日志会保留以便分享。
+Update	更新
+Upscaler	超分辨率
+Who's playing?	谁在玩？
+Why?	原因？
+#RRGGBB	#RRGGBB
+0 to 	0 到 
+A game's data	游戏数据
+A game's own settings (tap its tile) override these.	单个游戏自己的设置（点它的图标）会覆盖这里的设置。
+A game's page builds it, and Build all builds every game that needs it, one after the other. History shows the builds that ended.	在游戏页面可以构建它，全部构建会依次构建每个需要构建的游戏；历史里能看到已结束的构建。
+A pre-release: it becomes a full release after about a day without problems, and until then it may still have a fault. 	预发布版：约一天无问题后转为正式版，在此之前仍可能有故障。
+A screen takes at most 	一屏最多 
+A tap uses the theme at once; Custom opens its own page. Classic is the app's own look.	点一下立即套用主题；自定义会打开它自己的页面。经典是应用原本的外观。
+About	关于
+Add	添加
+Add 	添加 
+Add a driver	添加驱动
+Add a user	添加用户
+Add another	再加一个
+Add keys…	添加 keys…
+Add your game	添加你的游戏
+Added	已添加
+Added by you: 	由你添加：
+Advanced	高级
+Advanced (for testers)\nwindow and 3D scene set apart	高级（供测试）\n窗口与 3D 画面分开显示
+All	全部
+All done at about 	全部完成于 
+All set. Try it.	都设好了，试试吧。
+Allow	允许
+Allow alarms	允许闹钟
+Allow build kit downloads	允许下载构建 kit
+Allow installs	允许安装
+Allow unsigned build kits?	允许未签名的构建 kit？
+Also on the bottom screen (the companion)	同时显示在下屏（伴侣端）
+Also used by	也被用于
+AmiiboAPI lists no amiibo for this game. It looked for one, so any of yours can be placed.	AmiiboAPI 上没有这个游戏的 amiibo。它确实查过，所以你可以放任意一个。
+AmiiboAPI lists no use of it in this game. The game may still take it.	AmiiboAPI 上没有它在游戏中的用途记录，游戏仍可能识别它。
+Android opens its page for this app: turn the switch on, then come back here.	Android 会打开这个应用的设置页：打开开关后再回来。
+Another dump of 	另一个 dump：
+App default: 	应用默认：
+Aspect ratio \u00b7 	画面比例 · 
+Auto: 	自动：
+Back	返回
+Back to the game	回到游戏
+Back up each time the game saves	每次游戏存档时备份
+Background: 	背景：
+Banner	横幅
+Battery	电量
+Beta	测试版
+Brightness	亮度
+Brought by	贡献者
+Build destination	构建位置
+Builds	构建
+Buttons	按键
+CRT filter	CRT 滤镜
+Cannot start 	无法启动 
+Cannot start the game	无法启动游戏
+Change	更改
+Change picture	更换图片
+Check for updates	检查更新
+Checking for updates…	正在检查更新…
+Checking.	检查中。
+Checking\u2026	检查中…
+Choose a screen to go to its settings.	选择一个屏幕进入它的设置。
+Choose firmware…	选择固件…
+Clear	清除
+Close	关闭
+Close matches	近似匹配
+Colors	颜色
+Connect it again to go on where you were.	重新连接后可以从原处继续。
+Connected, not playing	已连接，未在游戏中
+Console mode	主机模式
+Console mode \u00b7 	主机模式 · 
+Continue as 	以此用户继续：
+Controls	控制
+Convert 	转换 
+Copy 	复制 
+Copy report	复制报告
+Copy the save?	复制存档？
+Couldn't reach the room	无法连接到房间
+Cover	封面
+DLC that goes in	将要装入的 DLC
+DM_WATCH_STALL=25	DM_WATCH_STALL=25
+Default (	默认（
+Delete	删除
+Delete this mod?	删除这个 mod？
+Developer  	开发者  
+Display	显示
+Display: 	显示：
+Docked now.	当前为主机模式。
+Don't show this again	不再显示
+Done	完成
+Download 	下载 
+Download a driver (GitHub releases)	下载驱动（GitHub releases）
+Download build kits is off, so nothing is downloaded.	已关闭构建 kit 下载，因此不会下载任何内容。
+Downloading 	正在下载 
+Dump folders need it, .nup files do not.	dump 文件夹需要它，.nup 文件不需要。
+Dump update 	update dump 
+Duplicate	重复
+Each step, the queue and what stopped.	每一步、队列以及在哪里停下。
+Edit 	编辑 
+Edit layout	编辑布局
+Edit this Mii	编辑这个 Mii
+Environment lines 	环境变量行 
+Every game is built and up to date with this app version.	所有游戏都已构建，且与本应用版本一致。
+Everyone on GitHub	GitHub 上的所有人
+Experimental  	实验性  
+FAIL: cannot open the log 	失败：无法打开日志 
+FSR sharpness	FSR 锐度
+Favourite colour	收藏色
+File: 	文件：
+Finishing graphics setup\n\nThis step finishes automatically.	正在完成图形初始化\n\n这一步会自动完成。
+Finishing the shader in progress, then the game starts	正在完成当前着色器，随后游戏启动
+Firmware needed	需要固件
+Fit 	适应 
+Fix the save folder	修复存档文件夹
+Folders of which game?	哪个游戏的文件夹？
+For another version	用于另一个版本
+For every game. Pressed buttons are always white.	对所有游戏生效。按下的按键始终显示为白色。
+For games you have not added yet	用于尚未添加的游戏
+For this game only. Default follows Settings.	仅对这个游戏生效。默认跟随设置。
+For this game. Settings › Controls › On-screen controller sets them for every game.	仅对这个游戏生效。设置 › 控制 › 屏幕手柄 可对所有游戏设置。
+For two screens	用于双屏
+Forgejo	Forgejo
+Forget	忽略
+Found 	找到 
+Frame generation (LSFG)	帧生成（LSFG）
+Frame generation (Lossless Scaling, your own Lossless.dll)	帧生成（Lossless Scaling，使用你自己的 Lossless.dll）
+Frame rate cap	帧率上限
+Frames per game frame	每个游戏帧插入的帧数
+From Eden, yuzu or Ryujinx	来自 Eden、yuzu 或 Ryujinx
+From a file	从文件
+From your picture	用你的图片
+Frosted and glass panels also round the buttons and move with a soft spring. Glass shows your background through them; the Theme page's Glass switch gives it to Custom too.	磨砂与玻璃面板还会让按钮变圆角并带轻柔弹簧动效。玻璃效果会透出背景，主题页的玻璃开关也能让自定义主题用上它。
+Full game speed at low frame rates	低帧率下保持完整游戏速度
+GPU driver (takes effect at the next game start)	GPU 驱动（下次启动游戏时生效）
+Game	游戏
+Game data on it	其中的游戏数据
+Game files	游戏文件
+Game language \u00b7 	游戏语言 · 
+Game page	游戏页面
+Game resolution	游戏分辨率
+Games in this app:	本应用中的游戏：
+Games that ask for a Mii show yours first, then the six default Miis. A game started after a change sees it.	需要 Mii 的游戏会先显示你的，然后才是六个默认 Mii。修改后启动的游戏才会看到变化。
+Games that ask for players open the Players window at their start. What it decides there counts for that game.	需要选择玩家的游戏会在启动时打开玩家窗口，那里选定的内容只对该游戏生效。
+Games that build with one take their signed kit again. A game only an unsigned kit adds is no longer listed from the next start. Builds stay.	用它构建的游戏会重新使用已签名的 kit。仅靠未签名 kit 添加的游戏从下次启动起不再列出，构建产物保留。
+Games you start here play as the user you pick.	在这里启动的游戏会以你选择的用户身份运行。
+Get it	获取
+Get the update from the PC	从 PC 获取更新
+GitHub	GitHub
+GitHub could not be reached, so nothing more was downloaded. Check the connection, then try again. 	无法连接 GitHub，因此没有继续下载。检查网络后重试。 
+Graphics self-test running (	图形自检运行中（
+Grid size	网格尺寸
+Guide	教程
+Help	帮助
+Hide after no touch	无操作后隐藏
+Hold 60 fps: never drop to 30, no frame holds	保持 60 fps：不降到 30，不做帧等待
+Host IPv4 address (optional :port)	主机 IPv4 地址（可选 :端口）
+Host room code: XXXX-XXXX-XXXX-XXXX	房主房间码：XXXX-XXXX-XXXX-XXXX
+How should the in-game menus look?	游戏内菜单的外观？
+How strongly this controller rumbles in games. Pick one to feel it.	这个手柄在游戏中的震动强度。选一个试试感受。
+Import	导入
+Import Miis	导入 Mii
+In 	在 
+In your library	在你的游戏库中
+In your library, 	在你的游戏库中，
+Install	安装
+Install 	安装 
+Install a driver zip (with meta.json)	安装驱动 zip（含 meta.json）
+Install an older version?	安装旧版本？
+Install failed	安装失败
+Install mod	安装 mod
+Installed 	已安装 
+Installed from this file	从此文件安装
+Installing from the file…	正在从文件安装…
+Installing from the file… 	正在从文件安装… 
+Internet / Tailscale	互联网 / Tailscale
+It goes on with the screens off and when you leave the app.	关屏或离开应用后仍会继续。
+It has symbols, no letters	它只有符号，没有字母
+It is made for 	它专为 
+It leaves yours with every game's data on it. The file you imported it from stays where it is.	它会把每个游戏的数据留在你的存储中。你导入时用的文件保持原处。
+It was built with an unsigned build kit, and Allow unsigned build kits is off. Rebuild it with its signed kit, or turn unsigned kits on again 	它是用未签名构建 kit 构建的，而“允许未签名构建 kit”已关闭。用其签名的 kit 重建，或重新开启未签名 kit 
+Items	物品
+Its cheats leave the in-game panel from the next start, and its files are deleted from this device. The game and its saves are not changed.	它的作弊项从下次启动起不再出现在游戏内面板，其文件会从本机删除。游戏和存档不受影响。
+Its cheats leave the in-game panel from the next start. The game's own file stays.	它的作弊项从下次启动起不再出现在游戏内面板。游戏自带的文件保留。
+Its files show here once it is built.	构建完成后它的文件会显示在这里。
+Keep Ready, Build needed and Not supported yet apart	把“就绪”“需要构建”“尚不支持”分开显示
+Keys, firmware and folders stay on this device.	keys、固件和文件夹都保存在本机。
+Last 30 s	最近 30 秒
+Layout	布局
+Learn shaders while playing	游戏中学习着色器
+Leave without saving?	不保存就离开？
+Link Play	联机游玩
+Loading the catalog…	正在加载目录…
+Looking at the app's storage…	正在查看应用存储…
+Looking in 	正在查看 
+Makes again what no longer fits this app version, and updates the dual-screen companion. 	重新生成与本应用版本不符的部分，并更新双屏伴侣端。
+Menu	菜单
+Menu sounds	菜单音效
+Menu: swipe in from the right edge, or press Back	菜单：从右边缘滑入，或按返回
+Mods & Cheats	Mod 与作弊
+More	更多
+More colours	更多颜色
+Motion estimation resolution (lower is faster)	运动估计分辨率（越低越快）
+Name, short name or title ID	名称、简称或 title ID
+New	新建
+Next	下一个
+No Miis found	没有找到 Mii
+No Miis yet. Make one with New Mii, or bring yours from another emulator with Import Miis; games that ask for a Mii show them first.	还没有 Mii。用“新建 Mii”创建一个，或用“导入 Mii”从其它模拟器导入；需要 Mii 的游戏会优先显示它们。
+No app on this phone can share a file. Save it to a folder instead.	这台手机上沒有能分享文件的应用，请改为保存到文件夹。
+No builds yet	还没有构建
+No controller	未连接手柄
+No game's name has “	没有游戏名称包含“
+No release names this build kit, so the app could not check where it comes from. It holds no code and only changes the game's 	没有 release 声明这个构建 kit，应用无法确认它的来源。它不含代码，只改变游戏的 
+No saves yet. Each game keeps a save for every user.	还没有存档。每个游戏为每个用户各保留一份存档。
+None yet. In a game, Edit layout changes that game's own layout first.	还没有。在游戏中，“编辑布局”会先修改那个游戏自己的布局。
+Not a color	不是有效颜色
+Not a value this row takes	不是这一行可用的值
+Not checked	未检查
+Not enough free space	可用空间不足
+Not in your library	不在你的游戏库中
+Not made for this phone's 	不是为这台手机的 
+Not now	现在不行
+Nothing builds now	当前没有需要构建的
+Nothing new	没有新内容
+Nothing to show.	没有可显示的内容。
+Nothing was changed. Write a color as # and six digits or letters A to F, for example #F08C14.	未做任何修改。颜色请写成 # 加六位数字或 A 到 F 的字母，例如 #F08C14。
+Now	现在
+OK	好
+On this phone	在这台手机上
+On your PC	在你的 PC 上
+Opacity 	不透明度 
+Open the in-game panel with a controller	用手柄打开游戏内面板
+Optional	可选
+Optional: the game plays as it does now. This version of 	可选：游戏照现在的方式运行。这个版本 
+Overnight sets an alarm for 	隔夜会在以下时间设闹钟：
+Pack	打包
+Pack exported	包已导出
+Pause	暂停
+Pause the game	暂停游戏
+Pause when the game comes back from the background	游戏从后台返回时暂停
+Paused\n\nTap to continue  (A or Start on a gamepad)	已暂停\n\n点击继续（手柄按 A 或 Start）
+Peanuts cracked	Peanuts 已破解
+Peanuts note	Peanuts 说明
+Performance and picture	性能与画面
+Pick how the menus look in a game. The menu's own settings change it later.	选择游戏中菜单的外观，之后可在菜单自身设置里修改。
+Pick it again	重新选择
+Pick the companion's .dsmod.zip file.	选择伴侣端的 .dsmod.zip 文件。
+Pick your dump folder, the one with base/ (and updates/), or your game's .nup or .nsp file.	选择你的 dump 文件夹（含 base/ 和 updates/），或游戏的 .nup / .nsp 文件。
+Pictures	图片
+Playing now	正在游玩
+Plays your own Switch games natively on this device.	在这台设备上原生运行你自己的 Switch 游戏。
+Ported from Eden (GPL-3.0-or-later). Lossless.dll is yours; it is never part of the app.	移植自 Eden（GPL-3.0-or-later）。Lossless.dll 由你自备，从不随应用分发。
+Position (this screen)	位置（本屏）
+Preparing shaders	正在准备着色器
+Press a button	请按一个键
+Press anything.	随便按一下。
+Press the button on your controller that should open the quick menu in a game. Back cancels.	按手柄上你想要用来打开快速菜单的键。返回可取消。
+Press the controller button for Switch 	按下 Switch 手柄上对应 
+Questions and answers	常见问题
+Quick menu button: 	快速菜单按键：
+Readiness check	就绪检查
+Reading the file…	正在读取文件…
+Reading the game files…	正在读取游戏文件…
+Reading the list of files…	正在读取文件列表…
+Ready · game code update waits	就绪 · 等待游戏代码更新
+Ready · shaders need one update	就绪 · 着色器需要一次更新
+Ready · update	就绪 · 更新
+Ready · updating game code	就绪 · 正在更新游戏代码
+Ready · updating shaders	就绪 · 正在更新着色器
+Rebuild	重新构建
+Recommended for this phone	推荐用于这台手机
+Refresh	刷新
+Remove companion	移除伴侣端
+Remove from list	从列表中移除
+Remove from queue	从队列中移除
+Remove from yours	从你的库中移除
+Remove the companion?	移除伴侣端？
+Remove unsigned kits?	移除未签名 kit？
+Remove user	移除用户
+Removing…	正在移除…
+Rename	重命名
+Replace 	替换 
+Reports on GitHub	GitHub 上的报告
+Reset game data	重置游戏数据
+Reset the layout?	重置布局？
+Reset to defaults	恢复默认
+Reset to defaults \u00b7 	恢复默认 · 
+Resolution	分辨率
+Resolution scale	分辨率缩放
+Resolution scale \u00b7 	分辨率缩放 · 
+Restart	重启
+Restart the game to apply	重启游戏后生效
+Restart the game to apply 	重启游戏后生效 
+Restart the game?	重启游戏？
+Rests in the centre.	静止时回到中心。
+Resume goes on with 	继续时使用 
+Rumble (the game's vibration)	震动（游戏振动）
+Rumble to find	测试震动强度
+Run again	再次运行
+Save in the game first	请先在游戏中存档
+Save these colors	保存这些颜色
+Screen rotation	屏幕旋转
+Screens off	关屏
+Search 	搜索 
+Search a name, a symptom or DM_...	搜索名称、症状或 DM_...
+Search every setting	搜索全部设置
+Second screen	第二屏
+Select a user	选择用户
+Set up	设置
+Set up again	重新设置
+Setting up Peanuts Native	正在设置 Peanuts Native
+Shader update	着色器更新
+Shader update available	有着色器更新
+Shaders missing	缺少着色器
+Shaders need one update	着色器需要一次更新
+Share	分享
+Share build log	分享构建日志
+Share log sends what happened, so it can be looked into.	分享日志会上报发生的情况，便于排查。
+Show	显示
+Show older releases	显示更早的版本
+Show saves	显示存档
+Show the log over the game	在游戏上显示日志
+Show the overlay over the game	在游戏上显示悬浮层
+Skip	跳过
+Start a game first	请先启动游戏
+Starting	正在启动
+Steps	步骤
+Stop it first (the in-game panel › Stop the game), then start 	请先停止它（游戏内面板 › 停止游戏），然后启动 
+Stop the game	停止游戏
+Stopped. 	已停止。
+Switch to 	切换到 
+Switching to 	正在切换到 
+System	系统
+System is the phone's own driver. A custom one can make a game run faster or look right, and another game worse. 	系统是手机自带的驱动。自定义驱动可能让某个游戏更快或画面更正确，也可能让另一个游戏更糟。
+TV connected	已连接电视
+Tap the preview to edit and try the controls full screen.	点击预览可编辑，并在全屏下试用控制。
+Target frame rate	目标帧率
+Thanks to everyone who tested a game on their device and wrote what they saw.	感谢所有在实机上测试并写下所见的人。
+The PC is getting it ready	PC 正在准备
+The app needs All files access to read your game dump. Allow it, then come back.	应用需要“所有文件访问权限”才能读取你的游戏 dump。授权后再回来。
+The build goes on. Tap a screen to bring it back.	构建仍在继续。点屏幕可把它调回来。
+The build queue is paused	构建队列已暂停
+The build with mods is not ready	带 mod 的构建尚未就绪
+The builds in the app's storage, 	应用存储中的构建，
+The builds that end on this device show here: how long each one took, and why one stopped and what helps.	在本机结束的构建会显示在这里：每个用了多久、为什么停下、什么办法有用。
+The changes to this Mii are not kept.	这个 Mii 的修改不会保留。
+The console's own pictures come from your firmware. The app reads them from it at its next start, or when you choose the firmware again under Console in Settings.	主机自带图片来自你的固件。应用会在下次启动时读取，或在设置 › 主机 里重新选择固件时读取。
+The controller went away	手柄已断开
+The controls you moved in an earlier version move over to the new layout the first time a game runs, because the picture's place is known only there. Edit the layout after that.	你在旧版本中调整过的按键会在游戏首次运行时迁移到新布局，因为只有那时才知道画面位置。之后可以再编辑布局。
+The dot is your stick right now. Let go of it: the yellow circle should just hold the dot. A bigger circle stops drift, a smaller one reacts 	圆点就是当前摇杆位置。松开它：黄圈应刚好包住圆点。圈越大越防漂移，越小反应越快
+The dual-screen companion is deleted from this device. The catalog can install it again.	双屏伴侣端已从本机删除，可在目录中重新安装。
+The folder you picked is empty. Your current save is in 	你选的文件夹是空的。你当前的存档在 
+The game ends; unsaved progress is lost. The log stays for Share log.	游戏将结束，未保存的进度会丢失。日志会保留以便分享。
+The game stops and starts again with the mods as they are now. Progress since the last save is lost.	游戏会停止并以当前 mod 状态重新启动。上次存档之后的进度会丢失。
+The game was not started	游戏没有启动
+The game will follow global settings. Extra environment lines are kept.	游戏将跟随全局设置。额外的环境变量行会保留。
+The list of games is not in this build.	此构建中没有游戏列表。
+The log could not be shared from here. Settings › Share log sends it.	无法从这里分享日志。设置 › 分享日志 可以发送。
+The next 	下一个 
+The notes could not be shown. They are on the release page.	无法显示说明，请在 release 页面查看。
+The releases did not load: 	版本列表加载失败：
+The settings you changed for this game that have a recommendation for this phone take it again. Your other settings stay.	你为这个游戏改过、且这台手机有推荐值的设置会重新采用推荐值，其它设置保持不变。
+The unsigned kits stay on this phone, unused. Games that built with one need a signed kit: rebuild them. A game only an unsigned kit 	未签名 kit 会留在本机但不再使用。用它构建过的游戏需要已签名的 kit：请重建。仅靠未签名 kit 
+The update page could not be shown. The newest version is on the project's releases page.	无法显示更新页面，最新版本见项目的 releases 页面。
+Their backups, 	它们的备份，
+There is no Wi-Fi, and Use mobile data is off, so the build kits wait for Wi-Fi. 	没有 Wi-Fi，且“使用移动数据”已关闭，构建 kit 会等待 Wi-Fi。
+They stay on this device. Nothing is uploaded.	它们只保存在本机，不会上传。
+This 	这个 
+This device has no app for that.	本机没有可以处理它的应用。
+This game has a Button mapping of its own. Here you change the controller's buttons for every game; in this game they go over the game's.	这个游戏有自己的按键映射。这里修改的是所有游戏的手柄按键；在该游戏里，这些设置会覆盖游戏自身的映射。
+This game is a copy in the app's storage (	这个游戏是应用存储中的一份副本（
+This game moves in whole frames: 	这个游戏以整帧推进：
+This game's Resolution sets the mode (Game settings).	这个游戏的分辨率决定模式（游戏设置）。
+This game's build has no amiibo stand yet.	这个游戏的构建还没有 amiibo 支架。
+This happens once for each graphics driver. After that the game starts right away.	每个显卡驱动只需一次，之后游戏会直接启动。
+This one has its own control: 	这一项有自己的控制：
+This phone's GPU is 	这台手机的 GPU 是 
+This source has no driver zips in its releases.	这个来源的 releases 里没有驱动 zip。
+Time of day	一天中的时间
+Tip: hold any number to see what it means. Kept for every game; a touch wakes a dimmed screen.	提示：长按任意数值可查看含义。对所有游戏生效；触摸可唤醒变暗的屏幕。
+To install the update, allow Peanuts Native to install apps (\"Install unknown apps\"), then come back.	要安装更新，请允许 Peanuts Native 安装应用（“安装未知应用”），然后回来。
+Try this if 	如果以下情况请试这个：
+Turnip recommended	推荐 Turnip
+Unsigned build kits off	未签名构建 kit 已关闭
+Up next	接下来
+Updates	更新
+Use a kit file	使用 kit 文件
+Use a kit file…	使用 kit 文件…
+Use an unsigned build kit?	使用未签名的构建 kit？
+Use mobile data	使用移动数据
+Use recommended \u00b7 	使用推荐值 · 
+Use this picture	使用这张图片
+Users	用户
+Version 	版本 
+Versions…	版本…
+Vibrate on each step	每步都震动
+Website	网站
+What Peanuts keeps for this controller	Peanuts 为此手柄保存的内容
+Which game is 	哪个游戏是 
+While it opens the quick menu, the game no longer gets this button: whatever the game does with it stops working. 	用它打开快速菜单后，游戏不再收到这个键：游戏原本用它做的操作会失效。
+Whose save	谁的存档
+You can leave this page. The download goes on while the app is open.	你可以离开此页面，下载会在应用打开期间继续。
+You have 	你有 
+You're about to play with the system GPU driver. We recommend Turnip for better game compatibility and stability.	你即将使用系统 GPU 驱动运行。为了更好的兼容性与稳定性，推荐使用 Turnip。
+Your files have an update this app does not build	你的文件有一个本应用不构建的更新
+Your firmware's Mii parts are missing, so the Miis show as letters. Add your firmware under Console in Settings to see their faces.	固件中缺少 Mii 相关部件，所以 Mii 只显示为字母。在设置 › 主机 中添加固件即可看到脸。
+Your firmware's Mii parts are missing, so there is no picture. Add your firmware under Console in Settings to see your Mii here.	固件中缺少 Mii 相关部件，因此没有图片。在设置 › 主机 中添加固件即可在此看到你的 Mii。
+Your games	你的游戏
+Your keys, firmware, GPU drivers and settings.	你的 keys、固件、GPU 驱动与设置。
+Your saves, 	你的存档，
+Yours	你的
