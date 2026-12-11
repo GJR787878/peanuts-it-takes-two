@@ -2222,9 +2222,27 @@ index 3b31e3a..94fee57 100644
              t.setTextSize(16);
              t.setGravity(Gravity.CENTER);
 diff --git a/android/app/src/main/java/dev/peanuts/ui/SettingsPage.java b/android/app/src/main/java/dev/peanuts/ui/SettingsPage.java
-index 7707a94..a735ba2 100644
+index 7707a94..a5b0616 100644
 --- a/android/app/src/main/java/dev/peanuts/ui/SettingsPage.java
 +++ b/android/app/src/main/java/dev/peanuts/ui/SettingsPage.java
+@@ -521,7 +521,7 @@ public final class SettingsPage {
+         String heading = null;
+         for (int i = 0; i < content.getChildCount(); i++) {
+             View v = content.getChildAt(i);
+-            if (v instanceof TextView && v.isAccessibilityHeading()) { heading = String.valueOf(((TextView) v).getText()).trim(); continue; }
++            if (v instanceof TextView && v.isAccessibilityHeading()) { heading = Zh.en(String.valueOf(((TextView) v).getText()).trim()); continue; }
+             if (!(v instanceof LinearLayout) || ((LinearLayout) v).getOrientation() != LinearLayout.VERTICAL) continue;   // the header (a row), the hint line
+             LinearLayout card = (LinearLayout) v;
+             List<View> kids = new ArrayList<>();
+@@ -533,7 +533,7 @@ public final class SettingsPage {
+             Item last = null;
+             for (View k : kids) {
+                 String t = title(k);
+-                if (t != null) { last = new Item(k, t, heading); out.add(last); }
++                if (t != null) { last = new Item(k, Zh.en(t), heading); out.add(last); }
+                 else if (last != null) last.after.add(k);
+             }
+         }
 @@ -1147,7 +1147,7 @@ public final class SettingsPage {
          if (search != null && search.isShowing()) return;
          Sheet.Body box = new Sheet.Body(a);
@@ -2374,3 +2392,16 @@ index 5673d6a..b1ad85e 100644
                  .setSingleChoiceItems(items, UsersPrefs.whoMode(a), (x, w) -> { UsersPrefs.whoMode(a, w); Feel.picked(x); x.dismiss(); refresh(); })
                  .setNegativeButton("Cancel", null).create();
          Feel.dialog(d);
+diff --git a/peanuts/tests/test_address_space.py b/peanuts/tests/test_address_space.py
+index 63e31d0..95f8340 100644
+--- a/peanuts/tests/test_address_space.py
++++ b/peanuts/tests/test_address_space.py
+@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parents[2]
+ GAME = ROOT / 'dm/games/game.py'
+ GEN = ROOT / 'dm/peanuts/profile/gen_runtime_profile.py'
+ HOST = ROOT / 'dm/host'
+-SET = {t: 39 for t in ('01007E301AA90000', '01005EA01C0FC001', '01005EA01C0FC000', '0100B36008F90000', '010014C011146000', '0100429011144000', '0100317013770000', '0100453019AA8000', '010067300059A000', '01006A800016E000', '010074F013262000', '01003DC0144B6000', '01009B50139A8000', '01008C8012920000', '01006C5015E84000')}   # title ID: the address_space its profile states
++SET = {t: 39 for t in ('01007E301AA90000', '01005EA01C0FC001', '01005EA01C0FC000', '0100B36008F90000', '010014C011146000', '0100429011144000', '0100317013770000', '0100453019AA8000', '010067300059A000', '01006A800016E000', '010074F013262000', '01003DC0144B6000', '01009B50139A8000', '01008C8012920000', '01006C5015E84000', '010092A0172E4000')}   # title ID: the address_space its profile states
+ ID = '0100000000F0F000'
+ TSV = ('title_id\t' + ID + '\nname\tTest\nprogram_id\t' + ID + '\nmodules\tmain\nromfs_marker\tromfs.img\n'
+        'mem_reserve\t0x100000\nmem_alias\t0x100000\nmem_stack\t0x100000\napp_pool\t0x100000\n')

@@ -60,10 +60,22 @@ out = [
     '        String v = TABLE.get(s);',
     '        return v != null ? v : s;',
     '    }', '',
+    '    /** The English a Chinese string came from: Settings places its rows by their English titles, so the',
+    '     *  text it reads back from a row (already Chinese) is turned back before it looks the row up. */',
+    '    public static String en(String s) {',
+    '        if (s == null) return null;',
+    '        String v = EN.get(s);',
+    '        return v != null ? v : s;',
+    '    }', '',
     '    private static final Map<String, String> TABLE = new HashMap<>();',
+    '    private static final Map<String, String> EN = new HashMap<>();', '',
+    '    private static void put(String k, String v) {',
+    '        TABLE.put(k, v);',
+    '        EN.putIfAbsent(v, k);',
+    '    }', '',
     '    static {',
 ]
-out += [f'        TABLE.put("{jesc(k)}", "{jesc(v)}");' for k, v in rows]
+out += [f'        put("{jesc(k)}", "{jesc(v)}");' for k, v in rows]
 out += ['    }', '}', '']
 OUT.write_text('\n'.join(out), encoding='utf-8')
 print(f'{len(rows)} entries -> {OUT.relative_to(ROOT)}')
