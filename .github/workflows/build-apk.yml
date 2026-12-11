@@ -1,0 +1,72 @@
+name: build-apk
+
+# Builds Peanuts Native with the It Takes Two profile compiled in:
+#   android/ondevice/build.sh  → the on-device packer stage (Python 3.14, Capstone, lz4,
+#                                 translator, SPIRV-Tools, unoodle)
+#   dm/peanuts/pack_worker     → nxpack_worker, _nxaes, _nxyaz0
+#   gradle apk                 → android/app/out/nxnative-android.apk
+#
+# The APK is a GPL-3.0-or-later build of github.com/igawa6/peanuts-native and carries no
+# game data: the pack is prepared on the phone from the player's own dump.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  apk:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check out peanuts-native at the pinned commit
+        run: |
+          git clone --filter=blob:none https://github.com/igawa6/peanuts-native.git "$RUNNER_TEMP/peanuts"
+          cd "$RUNNER_TEMP/peanuts"
+          git checkout 0aa7a8dbda9d9314033239b3be1ef3b5f0c78775
+
+      - name: Apply the It Takes Two profile
+        run: ./scripts/apply-profile.sh "$RUNNER_TEMP/peanuts"
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Android SDK
+        run: |
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" \
+            "platform-tools" "platforms;android-36" "build-tools;36.0.0" \
+            "cmake;3.22.1" "ndk;28.2.13676358"
+
+      - name: zsh and .NET 10 (the stage scripts need both)
+        run: |
+          sudo apt-get update && sudo apt-get install -y zsh
+          curl -sSL https://dot.net/v1/dotnet-install.sh -o /tmp/dotnet.sh
+          bash /tmp/dotnet.sh --channel 10.0 --install-dir "$RUNNER_TEMP/dotnet" --no-path
+          echo "$RUNNER_TEMP/dotnet" >> "$GITHUB_PATH"
+
+      - name: Packer stage
+        env:
+          ANDROID_NDK_HOME: ${{ env.ANDROID_HOME }}/ndk/28.2.13676358
+        run: |
+          cd "$RUNNER_TEMP/peanuts"
+          zsh android/ondevice/build.sh "$RUNNER_TEMP/pk" all
+          sh dm/peanuts/pack_worker/build.sh "$RUNNER_TEMP/pk/stage" \
+             "$RUNNER_TEMP/pk/py/prefix/include/python3.14"
+
+      - name: APK
+        run: |
+          cd "$RUNNER_TEMP/peanuts/android/app"
+          ./gradlew --no-daemon apk \
+            -PnxGames=010092A0172E4000 \
+            -PnxPackStage="$RUNNER_TEMP/pk/stage"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: peanuts-it-takes-two-apk
+          path: ${{ runner.temp }}/peanuts/android/app/out/nxnative-android.apk
+          if-no-files-found: error
