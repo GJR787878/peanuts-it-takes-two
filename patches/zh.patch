@@ -1025,7 +1025,7 @@ index 8e6d357..03a626c 100644
          return true;
      }
 diff --git a/android/app/src/main/java/dev/nxnative/android/Ui.java b/android/app/src/main/java/dev/nxnative/android/Ui.java
-index 88da5ce..627c0c8 100644
+index 88da5ce..73b06fd 100644
 --- a/android/app/src/main/java/dev/nxnative/android/Ui.java
 +++ b/android/app/src/main/java/dev/nxnative/android/Ui.java
 @@ -1,5 +1,7 @@
@@ -1061,6 +1061,27 @@ index 88da5ce..627c0c8 100644
          Button b = new Button(c) {
              @Override public void setEnabled(boolean on) { super.setEnabled(on); setAlpha(on ? 1f : 0.42f); }
          };
+@@ -630,9 +634,9 @@ final class Ui {
+             return this;
+         }
+ 
+-        Setting value(CharSequence s) { value.setText(s); value.setVisibility(s == null || s.length() == 0 ? View.GONE : View.VISIBLE); return this; }
++        Setting value(CharSequence s) { s = Zh.t(s); value.setText(s); value.setVisibility(s == null || s.length() == 0 ? View.GONE : View.VISIBLE); return this; }
+         /** What the setting needs before it works, in a short line of its own under the value (null: none), so the value still says what the setting does */
+-        Setting status(CharSequence s) { status.setText(s); status.setVisibility(s == null || s.length() == 0 ? View.GONE : View.VISIBLE); return this; }
++        Setting status(CharSequence s) { s = Zh.t(s); status.setText(s); status.setVisibility(s == null || s.length() == 0 ? View.GONE : View.VISIBLE); return this; }
+         /** The tag on the tags' line (null: none); warn picks the warning tint (Ui.tag) */
+         Setting tag(Context c, CharSequence s, boolean warn) {
+             if (s == null || s.length() == 0) { tag.setVisibility(View.GONE); line(); return this; }
+@@ -648,7 +652,7 @@ final class Ui {
+             return this;
+         }
+         /** The muted line under the value (null: none) */
+-        Setting note(CharSequence s) { note.setText(s); note.setVisibility(s == null || s.length() == 0 ? View.GONE : View.VISIBLE); return this; }
++        Setting note(CharSequence s) { s = Zh.t(s); note.setText(s); note.setVisibility(s == null || s.length() == 0 ? View.GONE : View.VISIBLE); return this; }
+ 
+         private CharSequence onText, offText;
+         /** A switch row's value line in words for each state (what On does, what Off does): it follows the switch, so it never contradicts it */
 diff --git a/android/app/src/main/java/dev/nxnative/android/Updater.java b/android/app/src/main/java/dev/nxnative/android/Updater.java
 index c6baaf6..d09fc38 100644
 --- a/android/app/src/main/java/dev/nxnative/android/Updater.java
@@ -1792,7 +1813,7 @@ index f2b8e74..fd9cfb4 100644
              if (which == 0) pick(a, id, REQ_BANNER);
              else if (w.equals(FETCH)) fetch(a, id, false, again);
 diff --git a/android/app/src/main/java/dev/peanuts/ui/GameSheet.java b/android/app/src/main/java/dev/peanuts/ui/GameSheet.java
-index a1763ca..f8c2fe7 100644
+index a1763ca..2e3a36b 100644
 --- a/android/app/src/main/java/dev/peanuts/ui/GameSheet.java
 +++ b/android/app/src/main/java/dev/peanuts/ui/GameSheet.java
 @@ -844,7 +844,7 @@ public final class GameSheet {
@@ -1813,6 +1834,15 @@ index a1763ca..f8c2fe7 100644
                  .setPositiveButton("Done", (d, w) -> {
                      List<String> out = new ArrayList<>(c.without);   // one not found now stays left out
                      for (int i = 0; i < in.length; i++) { out.remove(all.get(i).titleId.toUpperCase(Locale.ROOT)); if (!in[i]) out.add(all.get(i).titleId); }
+@@ -1113,7 +1113,7 @@ public final class GameSheet {
+             lp.topMargin = PUi.dp(a, 6);
+             col.addView(bar, lp);
+         }
+-        String said = row.value.getText().toString();
++        String said = Zh.en(row.value.getText().toString());   // PEANUTS: the row shows Chinese, the tests below compare English
+         explain(row.view, () -> show(start("space", "storage", warn != null ? "Low disk space" : "Space", "What the build needs: the .nup it imports and the pack it makes, a rough "
+                 + "estimate. A warning never stops Build: the build checks the space itself before it imports.", said), keys(yKey(), new String[] {"B", "Back"})));
+     }
 @@ -1282,10 +1282,10 @@ public final class GameSheet {
          if (t == null || t.base == null || !t.base.isNup() || lib == null) return;
          if (lib.building(t.titleId)) { Haptics.play(anchor, Haptics.Word.REJECT); Toasts.makeText(a, "Building now: Builds shows how far it is.", Toast.LENGTH_LONG).show(); return; }
