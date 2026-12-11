@@ -507,6 +507,10 @@ Rumble (the game's vibration)	震动（游戏振动）
 Rumble to find	测试震动强度
 Run again	再次运行
 SD card	SD 卡
+STEP 1 OF 4	第 1 步，共 4 步
+STEP 2 OF 4	第 2 步，共 4 步
+STEP 3 OF 4	第 3 步，共 4 步
+STEP 4 OF 4	第 4 步，共 4 步
 Save in the game first	请先在游戏中存档
 Save these colors	保存这些颜色
 Screen rotation	屏幕旋转
@@ -555,10 +559,13 @@ Starting	正在启动
 Starts games on the other screen and the companion on this one, for a clip-on top screen. From the next game start.	在另一块屏幕启动游戏、本屏显示副屏，用于夹式上屏；从下次启动游戏起生效。
 Step %d of %d	第 %d 步，共 %d 步
 Step 1	第 1 步
+Step 1 of 4	第 1 步，共 4 步
 Step 2	第 2 步
+Step 2 of 4	第 2 步，共 4 步
 Step 3	第 3 步
 Step 3 of 4	第 3 步，共 4 步
 Step 4	第 4 步
+Step 4 of 4	第 4 步，共 4 步
 Steps	步骤
 Stop	停止
 Stop all	全部停止
