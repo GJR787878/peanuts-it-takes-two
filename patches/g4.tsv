@@ -1,0 +1,194 @@
+Replace	替换
+Preparing	正在准备
+Preparing…	准备中…
+No log yet.	暂无日志。
+Delete the copy?	删除副本？
+Play without mods?	不使用模组游玩？
+Turn ADB control on?	开启 ADB 控制？
+. This cannot be undone.	。此操作无法撤销。
+Remakes what does not fit	重做不匹配的部分
+Game, pack and save folders	游戏、整合包与存档文件夹
+: same build IDs, same code	：构建 ID 与代码相同
+Can this phone run your games?	这台手机能运行你的游戏吗？
+Ready · shader update starting	就绪 · 开始更新着色器
+Ready · game code update paused	就绪 · 游戏代码更新已暂停
+This game's newest run or build	此游戏最近一次运行或构建
+The pack cannot start this game	该整合包无法启动此游戏
+A shortcut that starts this game	启动此游戏的快捷方式
+Forget the job or delete its files	放弃任务或删除其文件
+No pack for the Switch 2 Edition yet	暂无 Switch 2 版整合包
+Without them the game draws nothing.	缺少它们游戏无法绘制画面。
+While Home shows a game being prepared	主页显示游戏正在准备时
+, romfs/ and updates/<version>/romfs).	，romfs/ 与 updates/<version>/romfs）。
+Shaders up to date: nothing to translate.	着色器已是最新，无需转换。
+The same look on a game's companion screen	游戏副屏上保持相同观感
+A folder (with base/, and updates/ if any)	文件夹（含 base/，以及 updates/，如有）
+your original dump, the pack and your saves	你的原始 dump、整合包与存档
+This game has no pack that can be used yet.	此游戏暂无可用整合包。
+That folder is not on this phone's storage (	该文件夹不在这台手机的存储中（
+. Add it on its own to pick its pack folder.	。请单独添加它，以便选择其整合包文件夹。
+'s pack is still working: Play waits for it.	的整合包仍在处理：开始游戏会等待它。
+Keeps the busiest threads off the small cores	让最繁忙的线程避开小核
+The pack has no shaders for this app version.	该整合包没有此应用版本的着色器。
+, and it is not a dump Prepare can start from.	，且它不是“准备”可用的 dump。
+, or switch the edition back on the game's page.	，或在游戏页面切回该版本。
+Layout, when it shows, size, opacity and vibration	布局、显示时机、大小、透明度与振动
+Based on nxnative by seedds. LSFG from Eden (GPL-3.0).	基于 seedds 的 nxnative 开发。LSFG 来自 Eden（GPL-3.0）。
+Landscape: the game window stays horizontal on a phone	横屏：在手机上游戏窗口保持水平
+Hidden: a game with Resolution choices shows just those	隐藏：有分辨率选项的游戏只显示这些
+Pick your dump folder (with base/, and updates/ if any)	选择你的 dump 文件夹（含 base/ 与 updates/，如有）
+Untested: it may not start or may crash. Play asks first.	未测试：可能无法启动或崩溃；开始前会先询问。
+Ready · shader update waits for the other game's preparing	就绪 · 着色器更新等待另一个游戏的准备完成
+Only the list entry goes. Your dump, its pack and your saves	只移除列表条目；你的 dump、整合包与存档
+. Put it in Documents/Emulation/bios or Switch2, or pick it.	。请放到 Documents/Emulation/bios 或 Switch2，或手动选择。
+Automatic: the game follows the phone's rotation, portrait too	自动：游戏跟随手机旋转，竖屏也行
+scripts/pack_android.py --program 1 and put it in the app's packs/	scripts/pack_android.py --program 1 并放进应用的 packs/
+A command from another app was ignored (Settings › ADB control is off)	来自其他应用的命令已被忽略（设置 › ADB 控制已关闭）
+. the game page › Remove from list takes one away (nothing is deleted).	。游戏页面 › 从列表移除 只删条目，不删任何文件。
+This game has no pack that can be used. the game page › Folders picks one.	此游戏没有可用整合包；游戏页面 › 文件夹 可选择。
+Building, playing, updating and what to try when something fails (opens the browser)	构建、游玩、更新，以及出错时可尝试的做法（在浏览器中打开）
+. Install a build that includes them (Settings › About lists the games this one has).	。请安装包含它们的版本（设置 › 关于 中列出了本版本包含的游戏）。
+. By touch: swipe in from the left edge, or the right edge for the quick menu, or Back	。触屏操作：从左边沿滑入，或从右边沿滑入打开快捷菜单，或按返回键
+Showing the rows made for testing: Advanced resolution, Upscaler and Dynamic resolution	显示测试用选项：高级分辨率、超分与动态分辨率
+A dump folder (copied into the app: a folder needs All files access to be read where it is)	dump 文件夹（会被复制进应用；直接读取文件夹需要“所有文件访问”权限）
+Lets adb commands add games, start Prepare and install GPU drivers. Off: only you, in the app	允许 adb 命令添加游戏、启动准备与安装 GPU 驱动。关闭：只能你在应用内操作
+. No pack that fits was found: its card's Prepare makes one on this phone (one game at a time).	。未找到匹配的整合包：其卡片上的“准备”可在这台手机上生成（一次一个游戏）。
+\n\nAn extra driver setting is forcing the system driver. Change that setting to use your selected driver.	\n\n有额外的驱动设置强制使用系统驱动。请修改该设置以使用你选择的驱动。
+This app version needs new shaders. Prepare shaders translates them from your dump (the game's code is kept).	此应用版本需要新的着色器。“准备着色器”会从你的 dump 转换（游戏代码保持不变）。
+This game has no build that fits, and these game files cannot be built from here. Pick a build on the game page under Folders.	此游戏没有匹配的构建，且这些游戏文件无法在此构建。请在游戏页面的“文件夹”中选择一个构建。
+driver through Peanuts Native's launcher, without asking you. A GPU driver is code that runs inside the game. Turn it on only while you use adb, then off again.	通过 Peanuts Native 的启动器安装驱动，且不会询问你。GPU 驱动是在游戏内运行的代码。仅在用 adb 时开启，用完关掉。
+Peanuts Native is a fork of Banana Native by moceure (GPL-3.0), which is based on nxnative by seedds. Companions run on the Eden Duo runtime. LSFG from Eden (GPL-3.0).	Peanuts Native 是 moceure 的 Banana Native（GPL-3.0）分支，后者基于 seedds 的 nxnative。副屏运行于 Eden Duo 运行时。LSFG 来自 Eden（GPL-3.0）。
+Queued	已排队
+Untested	未测试
+Reading…	读取中…
+Destination	目标位置
+Import again?	重新导入？
+Build anyway?	仍然构建？
+It is installed.	已安装。
+, a rough estimate.	，仅为估算值。
+The update you picked.	你选择的更新。
+Pick the file again first	请先重新选择文件
+NSP or XCI, read directly	NSP 或 XCI，直接读取
+The last build was stopped	上次构建被停止
+Delete the old file first…	请先删除旧文件…
+, with the files chosen here	，使用此处选定的文件
+Paused: the phone is too hot	已暂停：手机过热
+No longer where it was found	已不在原位置
+Then the firmware, then Build	然后添加固件，再构建
+Reading the update you picked	正在读取你选择的更新
+The companion did not install	副屏未安装成功
+Supported, slower first build	受支持，首次构建较慢
+No DLC goes in, as you chose.	按你的选择，不放入 DLC。
+No DLC was found for this game.	未找到此游戏的 DLC。
+Delete the old game file first?	先删除旧游戏文件？
+A shortcut that opens this game	打开此游戏的快捷方式
+Keys are needed before building.	构建前需要密钥。
+Made from your game files before	之前由你的游戏文件生成
+Reads your original NSP/XCI files	直接读取你的原始 NSP/XCI 文件
+Imports the game files again first	先重新导入游戏文件
+Needed once, before the first build	首次构建前需要一次
+Firmware is needed before building.	构建前需要固件。
+Built without %,d of its %,d shaders	构建时缺少 %,d 个着色器（共 %,d 个）
+Import again takes the DLC found now.	重新导入会带上现在找到的 DLC。
+Put the missing NSP/XCI file back first	请先把缺失的 NSP/XCI 文件放回原位
+The newest update found in your folders.	你的文件夹中找到的最新更新。
+Building now: Builds shows how far it is.	正在构建：可在“构建”中查看进度。
+A dump folder: the build uses it as it is.	dump 文件夹：构建会直接使用它。
+It builds when the games before it are done.	前面排队的游戏完成后开始构建。
+It installs after the build when this is on.	开启时会在构建完成后安装。
+Add a game folder first in Settings › Library	请先在 设置 › 游戏库 中添加游戏文件夹
+Keys and firmware are needed before building.	构建前需要密钥与固件。
+Set the game folder first in Settings › Library	请先在 设置 › 游戏库 中设置游戏文件夹
+The newest build of this game, for a bug report	此游戏最新的构建，用于反馈问题
+first. Your game files and saves stay as they are.	。你的游戏文件与存档保持原样。
+It goes on in the background and with the screens off.	会在后台熄屏继续。
+No dual-screen companion is available for this game yet.	此游戏暂无可用双屏副屏。
+No update goes in, as you chose. Choose has the ones found.	按你的选择，不放入更新。“选择”中有已找到的更新。
+No update was found for this game. The base builds on its own.	未找到此游戏的更新，基础版本可单独构建。
+shaders are made for this phone. It goes on with the screens off.	着色器将为本机生成，熄屏继续。
+Play keeps working with the build it has until the new one is done.	新构建完成前，仍可用现有构建游玩。
+Settings › Library › Folders to build the game again from this page.	设置 › 游戏库 › 文件夹，可在此页面重新构建该游戏。
+Put the missing original NSP/XCI file back before playing or rebuilding.	游玩或重新构建前，请把缺失的原始 NSP/XCI 文件放回。
+A pack made on a computer or exported from another phone, instead of building here.	在电脑上制作或从其他手机导出的整合包，无需在本机构建。
+estimate. A warning never stops Build: the build checks the space itself before it imports.	估算。警告不会阻止构建：构建在导入前会自行检查空间。
+Keys and firmware are added once for every game. A missing font can crash some games at boot.	密钥与固件对所有游戏只需添加一次；缺少字体可能导致部分游戏启动崩溃。
+. It goes on with the screens off and when you leave the app. Stop keeps what it made so far.	。熄屏或离开应用后仍会继续；停止会保留已完成的部分。
+may crash or may draw parts wrongly, and its first build is slower because it looks at every shader. Your game files and saves do not change.	可能崩溃或部分画面错误，且首次构建较慢（需检查全部着色器）。你的游戏文件与存档不会改变。
+Build…	构建…
+Update…	更新…
+Working	处理中
+Rebuild…	重新构建…
+Build 1 game?	构建 1 个游戏？
+Checking your games.	正在检查你的游戏。
+This device has no browser.	此设备没有可用的浏览器。
+Builds shows how far it is.	可在“构建”中查看进度。
+1 game is in the build queue.	1 个游戏在构建队列中。
+. It goes on with the screens off.	。会在熄屏状态下继续。
+, then Rescan (Settings › Library).	，然后重新扫描（设置 › 游戏库）。
+installing the dual-screen companion	正在安装双屏副屏
+. Wait for it to finish, then build.	。请等它完成后再构建。
+Open the game from Home to resume it.	从主页打开游戏以继续。
+. Press for the next view, hold to choose	。点按切换到下一种视图，长按可选择
+Its file is no longer where it was found.	其文件已不在原位置。
+Open the game from Home to try it anyway.	从主页打开游戏仍可尝试。
+The build stopped. Builds says why and what helps.	构建已停止；“构建”页会说明原因与解决办法。
+in Settings › App › Build kits. Nothing was deleted.	在 设置 › 应用 › 构建套件 中。未删除任何内容。
+The build stopped. Resume in Builds goes on from there.	构建已停止；在“构建”中继续即可从断点接着做。
+Add your firmware first in Settings › Console, then build.	请先在 设置 › 主机 添加固件，再构建。
+Needs Bottom screen on.	需要开启“副屏”。
+prod.keys is in the app (	prod.keys 已在应用内（
+Pick your firmware folder	选择你的固件文件夹
+Copying the firmware zip…	正在复制固件 zip…
+Delete the original dump?	删除原始 dump？
+Make your own Miis for games	为游戏制作你自己的 Mii
+Cheats and mods in the quick menu	快捷菜单中的金手指与模组
+the importer is not in this build	此构建中没有导入器
+that file is too large for a prod.keys	该文件对 prod.keys 来说过大
+Firmware not added: add your prod.keys	固件未添加：请先添加 prod.keys
+Off: the companion stays on this device.	关：副屏留在本设备。
+that file is too large for a firmware zip	该文件对固件 zip 来说过大
+Android has no Alarms & reminders page here	此设备没有 Android 的“闹钟与提醒”页面
+Delete original dumps of games already built	删除已构建游戏的原始 dump
+Firmware not added: could not copy the zip (	固件未添加：无法复制 zip（
+Firmware and keys should be the same version.	固件与密钥应为同一版本。
+developer readout on (long press to turn off)	开发者读数已开启（长按关闭）
+Off: starting a game pauses music or a video.	关：启动游戏会暂停音乐或视频。
+A new build starts only while the phone charges	仅在充电时开始新的构建
+On: music or a video keeps playing beside the game.	开：音乐或视频在游戏旁继续播放。
+To add a later game update you will need this file again.	之后添加游戏更新时还会需要此文件。
+The companion's screen follows the main screen's brightness	副屏亮度跟随主屏
+Off. Tap to follow the system's touch feedback setting again.	关。点按可重新跟随系统的触感设置。
+The importer is not in this build: the firmware is read when it is.	此构建中没有导入器：等它加入后才能读取固件。
+Also offer a new version on its first day, before it is a full release	新版本发布首日即提供，即使尚未转为正式版
+Android's own screen while you play. Tap for the game's live stats there.	游玩时显示 Android 界面。点按可改为在该屏显示游戏实时数据。
+On: while you play on this device, a connected TV or monitor shows the companion.	开：在本设备游玩时，连接的电视或显示器显示副屏。
+Play on the TV is on: the game goes to the TV, its companion stays on this device.	“在电视上玩”已开启：游戏投到电视，副屏留在本设备。
+Reduced: fades and progress only. Tap to follow the system's animation setting again.	减弱：仅保留淡入淡出与进度动画。点按可重新跟随系统动画设置。
+Off. Tap for soft sounds on each step, choice and Play, here and in the in-game menus.	关。点按可在应用与游戏内菜单中为每一步、选择与开始启用柔和音效。
+On: messages for testers and the in-game menu's tool words show. Tap to turn them off.	开：显示测试者信息与游戏内菜单的术语。点按可关闭。
+Waiting for file access: allow All files access for the app, and the firmware is read.	等待文件访问：允许应用“所有文件访问”后即可读取固件。
+Play on the TV: a game starts full screen on a TV or monitor. Tap to follow the system.	在电视上玩：游戏在电视或显示器上全屏启动。点按可改为跟随系统。
+System: follows Android's touch feedback setting. Tap to turn the app's own haptics off.	系统：跟随 Android 的触感设置。点按可关闭应用自身的触感。
+Off: a second screen shows Android's own launcher while you are here. Tap to turn it on.	关：停留在应用内时，第二块屏幕显示 Android 桌面。点按可开启。
+System: a TV or monitor shows what Android sends it. Tap to start games on the TV instead.	系统：电视或显示器显示 Android 投送的内容。点按可改为在电视上启动游戏。
+Without it the app waits in the background, and Android may stop that wait before the night.	没有它，应用只能在后台等待，而 Android 可能在夜里中断该等待。
+System: follows Android's animation setting. Tap for reduced motion (fades and progress only).	系统：跟随 Android 的动画设置。点按可改为减弱动效（仅淡入淡出与进度）。
+Needed to build a game (Build asks for them). Tap to pick the prod.keys from your own console.	构建游戏时需要（构建时会询问）。点按可选择你自己主机的 prod.keys。
+Games find your amiibo on Peanuts' stand, from their next start. Off: they find none, as before.	游戏可从下次启动起在 Peanuts 台座上找到你的 amiibo。关闭：与以前一样找不到。
+Used by games and companions. Missing characters in Android's fonts can prevent a game from starting.	游戏与副屏会用到。Android 字体缺少字符可能导致游戏无法启动。
+Off: no messages for testers, and the in-game menu in plain words. The log keeps them. Tap to show them.	关：不显示测试者信息，游戏内菜单使用通俗说法（日志仍保留）。点按可显示。
+On: a second screen shows the game you are on, with Play and its page. Tap to leave that screen to Android.	开：第二块屏幕显示当前游戏，含“开始”与游戏页面。点按可交还给 Android。
+Pick the file from the phone's storage (not Recent or a cloud provider), so the app can open it by its path.	请从手机存储中选择文件（不要用“最近”或云服务），应用需要按路径直接打开它。
+Nothing to free: no built game still has its original game files in your folders (or the library is still scanning).	没有可释放的空间：文件夹中已没有已构建游戏的原始文件（或游戏库仍在扫描）。
+On: soft sounds for each step, choice and Play. Silent when Android's touch sounds are off or the phone is on silent.	开：每一步、选择与开始都有柔和音效。Android 触摸音关闭或手机静音时不发声。
+On: games start on the other screen, the companion is on this one. Tap to swap back. Takes effect at the next game start.	开：游戏在另一块屏幕启动，副屏在本屏。点按可换回，下次启动游戏生效。
+Pages made for one game that show on the second screen while you play, like its map or items. Install, update or remove them.	为单个游戏制作、游玩时显示在第二块屏幕的页面（如地图、道具）。可安装、更新或移除。
+On: with a controller connected, the game shares this screen with its companion. Arrange screens in the in-game menu moves them.	开：连接手柄时，游戏与副屏共用本屏，可在游戏内菜单中调整位置。
+The game's cover stays on the second screen while you play. A four-finger tap on the game hides or shows it. Tap to leave it to Android.	游玩时游戏封面留在第二块屏幕；在游戏上四指轻点可隐藏或显示。点按可交还给 Android。
+Pages made for one game that show beside it or from the in-game menu while you play, like its map or items. Install, update or remove them.	为单个游戏制作、游玩时显示在游戏旁或游戏内菜单中的页面（如地图、道具）。可安装、更新或移除。
+Off: games start on this screen, the companion is on the other one. Tap to swap, for a clip-on top screen. Takes effect at the next game start.	关：游戏在本屏启动，副屏在另一块屏。点按可交换，适用于夹式上屏；下次启动游戏生效。
+That file is not a prod.keys the app can read. Your keys were not changed. Pick the prod.keys from your own console, the same version as your firmware.	该文件不是应用能读取的 prod.keys，密钥未修改。请选择你自己主机的 prod.keys，版本需与固件一致。
+Turning this on downloads each amiibo's picture from AmiiboAPI on GitHub (raw.githubusercontent.com) when a page shows it. Off: Peanuts' own card, nothing downloaded.	开启后，页面显示 amiibo 时会从 GitHub 上的 AmiiboAPI（raw.githubusercontent.com）下载其图片。关闭：使用 Peanuts 自带卡片，不下载任何内容。
+These games are built, so they play and rebuild without their original dump. Keep the original if you will add a later game update: an update can only be applied to the original.	这些游戏已构建，无需原始 dump 即可游玩与重建。若之后要添加更新，请保留原始文件：更新只能应用到原始文件。
+Stats: frame rate, frame times, GPU, CPU, temperature, battery and the game's RAM while you play. A four-finger tap on the game hides or shows it. Tap for the game's cover instead.	数据：游玩时的帧率、帧时间、GPU、CPU、温度、电量与游戏内存占用。在游戏上四指轻点可隐藏或显示。点按可改为显示游戏封面。
+On a device with one screen, while a controller is connected, the game and its companion share the screen: the game at the left or on top, the companion beside it. Arrange screens in the in-game menu moves and resizes them. Without a controller the touch controls need the whole screen, so the game keeps it.	在单屏设备上，连接手柄时游戏与副屏共用屏幕：游戏在左或在上，副屏在旁边；可在游戏内菜单中移动与缩放。未连接手柄时触屏按键需要整块屏幕，因此游戏独占全屏。
