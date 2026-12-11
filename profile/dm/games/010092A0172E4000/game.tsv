@@ -36,7 +36,7 @@ fps_target	60
 # only the console's own 64 GB alias region holds: address space type 3 (39-bit). The row is
 # commented out because the NPDM is the authority and no dump was read here: run
 # tools/npdm_check.py against main.npdm, then uncomment it if the type is 3.
-# address_space	39
+address_space	39
 mem_reserve	0x1030000000
 mem_alias	0x1008000000
 mem_stack	0x10000000
