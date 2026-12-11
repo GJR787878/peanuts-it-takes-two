@@ -1,26 +1,41 @@
-# 汉化（Chinese UI）
+# 中文化（Chinese UI）
 
-界面里的英文文本是**硬编码在 Java 里**的（`strings.xml` 只有 17 条），所以不能靠加
-`values-zh/`。这里用一层运行时查表：
+Peanuts Native 的界面文案几乎全部硬编码在 Java 里，而且大量句子是用 `+` 拼接的（`"3" + " games" + " left"`），
+所以不能用系统 `strings.xml` 本地化，也不能只靠词表逐词替换。这里的做法是**运行时整句查表**：
 
-- `patches/zh.patch`：给 peanuts-native 打的补丁
-  - 新增 `dev/peanuts/ui/Zh.java`：一张 `English → 中文` 的静态表，查不到就原样返回
-  - `PUi.text()` / `PUi.button()` / `Ui.text()` / `Ui.button()` 四个文字入口各加一行 `s = Zh.t(s)`
-  - 直接 `setText/setTitle/setMessage/setHint/Toast.makeText` 的字面量调用点（72 个文件、202 处）包一层 `Zh.t(...)`
-- `patches/zh.tsv`：465 条对照表，**改这里就能改文案**，然后用 `scripts/gen_zh.py` 重新生成 `Zh.java`
+1. `android/app/src/main/assets/zh.tsv` — 英文 → 中文 对照表（当前 **719** 条），一条一行、制表符分隔。
+2. `scripts/gen_zh.py` — 由 `zh.tsv` 生成 `android/app/src/main/java/dev/peanuts/ui/Zh.java`
+   （纯静态 `HashMap`，无需 `Context`；查不到就原样返回英文，不会出现空白）。
+3. `Zh.t(String)` 挂在四个文本入口上：`PUi.text` / `PUi.button` / `Ui.text` / `Ui.button`，
+   另有 202 处 `setText/setTitle/setMessage/setHint/Toast.makeText` 字面量已包成 `Zh.t("…")`。
+4. `patches/zh.patch` — 以上所有改动的完整 patch，`git apply patches/zh.patch` 即用。
 
-## 用法
+## 覆盖范围
 
-```bash
-cd <peanuts check out>
-git apply <this repo>/patches/zh.patch        # 或 checkout 后手动合
-python3 <this repo>/scripts/gen_zh.py .       # 只有改了 zh.tsv 才需要
-./gradlew apk -PnxGames=010092A0172E4000 -PnxPackStage=<stage>
-```
+| 区域 | 状态 |
+| --- | --- |
+| 设置首页（十个分区卡片：标题 + 副标题 + 分区名 + 分组名） | 已覆盖 |
+| 首次设置向导（欢迎/文件访问/密钥/固件/游戏文件夹/完成，含按钮与提示） | 已覆盖 |
+| 设置行标题（Console / Graphics / App / Developer 各页内的行） | 部分 |
+| 游戏库、游戏页面、构建页、游戏内菜单、进阶页 | 待覆盖（约 5,900 条字面量，需逐句改写，不能靠词表） |
 
-## 覆盖范围与限制
+## 为什么剩下的不能靠词表
 
-- 覆盖：按钮、页标题、卡片正文、对话框标题/正文、Toast、开关说明等所有走上面入口或字面量 setter 的文本
-- 不覆盖：运行时拼接出来的句子（`"Build " + name`）、纯日志、以及通过变量传入的文本——它们保持英文，不会报错
-- 未翻译项会在界面上显示英文原文（`Zh.t` 的兜底行为），所以可以渐进式补 `zh.tsv`
-- 文本宽度按英文设计，个别按钮中文变短/变长会略紧，属正常现象
+英文句子在代码里由片段拼成，例如 `1 game` + ` waits.`，词表只能替换整段字符串；
+所以剩余页面需要**改写拼接片段为中文可拼接的片段**（或整句重排），属于代码级改动，按页面分批推进。
+
+## 已知边界
+
+- 运行时拼接的句子若未逐句改写，仍是英文。
+- 未收录的句子显示英文原文；把那一行补进 `zh.tsv`、重跑 `scripts/gen_zh.py` 即可，无需改代码。
+
+## 固件卡住的修复（同一提交）
+
+`SetupPage` 在 `LibrarySettings.firmwareState()` 处于 `Reading…/Copying…` 时只画一张卡片 + 黄色进度条 + 稍后按钮，
+一旦读取线程异常退出（native 导入器缺失或 `UnsatisfiedLinkError`），状态会永远停在 "Reading the firmware…"，
+界面上就表现为「加不上固件、没有按钮、没有报错」。现在：
+
+- `LibrarySettings.extractFonts` 用 `try/catch (Throwable)` 包住导入器调用，失败时把状态改成
+  `Firmware not added: <原因>`，不再假死；
+- 该卡片上多了一个「Choose another file / 重新选择文件」按钮（`LibrarySettings.clearFirmwareState`），
+  可清掉卡住的状态重新选固件。

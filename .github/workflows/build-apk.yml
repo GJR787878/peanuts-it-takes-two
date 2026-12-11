@@ -61,11 +61,12 @@ jobs:
         run: |
           cd "$RUNNER_TEMP/peanuts/android/app"
           ./gradlew --no-daemon apk \
+            -PnxApp=peanuts \
             -PnxGames=010092A0172E4000 \
             -PnxPackStage="$RUNNER_TEMP/pk/stage"
 
       - uses: actions/upload-artifact@v4
         with:
           name: peanuts-it-takes-two-apk
-          path: ${{ runner.temp }}/peanuts/android/app/out/nxnative-android.apk
+          path: ${{ runner.temp }}/peanuts/android/app/out/nxnative-android-peanuts.apk
           if-no-files-found: error

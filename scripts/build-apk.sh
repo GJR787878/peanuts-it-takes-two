@@ -27,10 +27,13 @@ HERE=$(cd "$(dirname "$0")" && pwd)
 "$HERE/apply-profile.sh" "$PEANUTS"
 
 cd "$PEANUTS"
-./gradlew --no-daemon assembleDebug \
+# -PnxApp=peanuts is not optional: without it Gradle builds the upstream test app
+# (dev.nxnative.android), which carries no libnximport.so, no library UI and no Prepare.
+./gradlew --no-daemon apk \
+  -PnxApp=peanuts \
   -PnxGames="$TITLE" \
   -PnxPackStage="$STAGE"
 
-APK=$(ls -1t app/build/outputs/apk/debug/*.apk | head -1)
+APK=$(ls -1t out/*.apk | head -1)
 cp "$APK" "$OUT"
 echo "wrote $OUT ($(stat -c %s "$OUT") bytes)"

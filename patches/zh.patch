@@ -2072,10 +2072,26 @@ index ab150e1..fdcdaa4 100644
      }
  }
 diff --git a/android/app/src/main/java/dev/peanuts/ui/LibrarySettings.java b/android/app/src/main/java/dev/peanuts/ui/LibrarySettings.java
-index 55e63de..1ff0bb1 100644
+index 55e63de..8b7f4b1 100644
 --- a/android/app/src/main/java/dev/peanuts/ui/LibrarySettings.java
 +++ b/android/app/src/main/java/dev/peanuts/ui/LibrarySettings.java
-@@ -497,7 +497,7 @@ public final class LibrarySettings {
+@@ -382,6 +382,15 @@ public final class LibrarySettings {
+     /** What a firmware read is doing or why it stopped ("Reading the firmware…", "Firmware not added: …", "Waiting for file access…"), null when nothing is (SetupPage) */
+     static String firmwareState() { return fontsState; }
+ 
++    /** Clears a read that is stuck ("Reading the firmware…" with no thread behind it: the importer failed), so the choices show again */
++    static void clearFirmwareState(Activity a) {
++        fontsState = null;
++        firmwareTried = null;
++        refreshRows();
++        SetupPage.resumed(a);
++        Library.changed(a);
++    }
++
+     static CharSequence fontsValue(Activity a, String none) {
+         firmwareAfterAccess(a);
+         String fw = PeanutsPrefs.firmwareDir(a);
+@@ -497,7 +506,7 @@ public final class LibrarySettings {
       */
      static void askAlarms(Activity a) {
          if (dev.peanuts.build.BuildPipeline.exactAlarms(a)) return;
@@ -2084,7 +2100,7 @@ index 55e63de..1ff0bb1 100644
                  .setMessage("Overnight sets an alarm for " + dev.peanuts.build.BuildQueue.NIGHT_FROM + ":00 so the builds start on time. Allow Alarms & reminders for the app. "
                          + "Without it the app waits in the background, and Android may stop that wait before the night.")
                  .setPositiveButton("Open settings", (d, w) -> {
-@@ -508,7 +508,7 @@ public final class LibrarySettings {
+@@ -508,7 +517,7 @@ public final class LibrarySettings {
  
      /** "Allow file access": why, and the button to the app's All files access page */
      static void askAccess(Activity a, String why) {
@@ -2093,7 +2109,29 @@ index 55e63de..1ff0bb1 100644
      }
  
      /** As upstream's MainActivity.openAccessSettings: the app's own All files access page, else the list */
-@@ -755,5 +755,5 @@ public final class LibrarySettings {
+@@ -605,8 +614,19 @@ public final class LibrarySettings {
+                 UI.post(() -> { fontsState = "Firmware not added: add your prod.keys first (Keys, above). The firmware is read then; choose it again if it is not."; fontsLanded(a); });
+                 return;
+             }
+-            int r = imp.firmwareFonts(source, out.getPath());
+-            String err = imp.lastError();
++            int r;
++            String err;
++            try {
++                r = imp.firmwareFonts(source, out.getPath());
++                err = imp.lastError();
++            } catch (Throwable t) {
++                // The importer is not in this build, or the native call failed: say so and let the picker show again, instead of
++                // sitting on "Reading the firmware…" for ever (the row has nothing to wait for once the thread is gone).
++                if (deleteAfter != null) deleteAfter.delete();
++                String why = t instanceof UnsatisfiedLinkError ? "the importer is not in this build" : String.valueOf(t.getMessage());
++                UI.post(() -> { fontsState = "Firmware not added: " + why; fontsLanded(a); });
++                return;
++            }
+             if (r == 0) PeanutsPrefs.firmwareRead(a, FIRMWARE_READ);   // read whole: what this firmware lacks is not looked for again (addMissingFonts)
+             if (deleteAfter != null) deleteAfter.delete();
+             UI.post(() -> { fontsState = r == 0 ? null : "Firmware not added: " + err
+@@ -755,5 +775,5 @@ public final class LibrarySettings {
          d[0] = PUi.sheet(a, "Free up space", box).setPositiveButton("Done", null).show();
      }
  
@@ -2196,6 +2234,18 @@ index 7707a94..a735ba2 100644
          q.setTextSize(15);
          q.setSingleLine(true);
          q.setInputType(android.text.InputType.TYPE_CLASS_TEXT | android.text.InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS);
+diff --git a/android/app/src/main/java/dev/peanuts/ui/SetupPage.java b/android/app/src/main/java/dev/peanuts/ui/SetupPage.java
+index 0113daf..48e33db 100644
+--- a/android/app/src/main/java/dev/peanuts/ui/SetupPage.java
++++ b/android/app/src/main/java/dev/peanuts/ui/SetupPage.java
+@@ -508,6 +508,7 @@ final class SetupPage {
+             card.addView(head);
+             PUi.add(card, Strip.of(a, PUi.col(a, R.color.bn_card_stroke), true), 12, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+             body.addView(card);
++            buttons.add(quiet(a, "Choose another file", v -> LibrarySettings.clearFirmwareState(a)));
+             buttons.add(primary = quiet(a, "Later", v -> later(a, "firmware_later", Step.FIRMWARE)));
+             return;
+         }
 diff --git a/android/app/src/main/java/dev/peanuts/ui/StartCover.java b/android/app/src/main/java/dev/peanuts/ui/StartCover.java
 index 9a0798b..75db2d3 100644
 --- a/android/app/src/main/java/dev/peanuts/ui/StartCover.java
